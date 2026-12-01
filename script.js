@@ -2,6 +2,43 @@
 // IBIRAL ELEC – Main JavaScript
 // ====================================================
 
+// ── Pages CMS content loader ──
+(async function loadContent() {
+  try {
+    const [sRes, cRes] = await Promise.all([
+      fetch('/content/settings.json'),
+      fetch('/content/clients.json')
+    ]);
+
+    if (sRes.ok) {
+      const s = await sRes.json();
+      const tel1Href = 'tel:' + s.telephone_1.replace(/\s/g, '');
+      const tel2Href = 'tel:' + s.telephone_2.replace(/\s/g, '');
+
+      document.querySelectorAll('[data-cms="tel1"]').forEach(el => { el.textContent = s.telephone_1; });
+      document.querySelectorAll('[data-cms="tel2"]').forEach(el => { el.textContent = s.telephone_2 + ' (Astreinte)'; });
+      document.querySelectorAll('[data-cms="email"]').forEach(el => { el.textContent = s.email; });
+      document.querySelectorAll('[data-cms="adresse"]').forEach(el => { el.innerHTML = s.adresse_ligne1 + '<br />' + s.adresse_ligne2; });
+      document.querySelectorAll('[data-cms="adresse-inline"]').forEach(el => { el.textContent = s.adresse_ligne1 + ', ' + s.adresse_ligne2; });
+      document.querySelectorAll('[data-cms="hero_sub"]').forEach(el => { el.innerHTML = s.hero_sub.replace(/\n/g, '<br />'); });
+      document.querySelectorAll('[data-cms-href="tel1"]').forEach(el => { el.setAttribute('href', tel1Href); });
+      document.querySelectorAll('[data-cms-href="tel2"]').forEach(el => { el.setAttribute('href', tel2Href); });
+      document.querySelectorAll('[data-cms-href="email"]').forEach(el => { el.setAttribute('href', 'mailto:' + s.email); });
+    }
+
+    if (cRes.ok) {
+      const data = await cRes.json();
+      const container = document.querySelector('.clients-logos');
+      if (container && Array.isArray(data.clients) && data.clients.length) {
+        container.innerHTML = data.clients.map((c, i) => {
+          const sep = i > 0 ? '<span class="client-sep">·</span>' : '';
+          return sep + '<div class="client-item"><img src="' + c.logo + '" alt="' + c.nom + '" class="client-logo" /><span class="client-name">' + c.nom + '</span></div>';
+        }).join('');
+      }
+    }
+  } catch (_) { /* fallback to static HTML */ }
+})();
+
 document.addEventListener('DOMContentLoaded', () => {
 
   // ── Header scroll effect ──

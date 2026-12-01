@@ -1,0 +1,44 @@
+media:
+  input: assets
+  output: /assets
+
+content:
+  - name: settings
+    label: "Paramètres du site"
+    path: content/settings.json
+    type: file
+    fields:
+      - name: telephone_1
+        label: Téléphone principal
+        type: string
+      - name: telephone_2
+        label: Téléphone astreinte
+        type: string
+      - name: email
+        label: Email de contact
+        type: string
+      - name: adresse_ligne1
+        label: Adresse – rue
+        type: string
+      - name: adresse_ligne2
+        label: Adresse – ville
+        type: string
+      - name: hero_sub
+        label: Texte hero (sous le titre)
+        type: text
+
+  - name: clients
+    label: "Clients – Ils nous ont fait confiance"
+    path: content/clients.json
+    type: file
+    fields:
+      - name: clients
+        label: Liste des clients
+        list: true
+        fields:
+          - name: nom
+            label: Nom du client
+            type: string
+          - name: logo
+            label: Logo
+            type: image

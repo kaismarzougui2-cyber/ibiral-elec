@@ -1,0 +1,10 @@
+{
+  "clients": [
+    { "nom": "CARL CONSTRUCTION", "logo": "/assets/carl-logo.jpg" },
+    { "nom": "EIFFAGE ROUTE", "logo": "/assets/eiffage-route-logo.png" },
+    { "nom": "EIFFAGE GÉNIE CIVIL", "logo": "/assets/eiffage-genie-civil-logo.png" },
+    { "nom": "CELIK", "logo": "/assets/celik-logo.jpg" },
+    { "nom": "COREDIF", "logo": "/assets/coredif-logo.jpg" },
+    { "nom": "EUROPEAN HOMES", "logo": "/assets/european-homes-logo.jpg" }
+  ]
+}
