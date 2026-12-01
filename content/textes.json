@@ -1,0 +1,353 @@
+{
+  "header": {
+    "tagline": "Installation provisoire de chantier & IRVE",
+    "nav_1": "Notre engagement",
+    "nav_2": "Nos services",
+    "nav_cta": "Contactez-nous"
+  },
+  "hero": {
+    "badge": "Spécialiste BTP",
+    "titre_sub": "Expert en installations provisoires et IRVE",
+    "cta_1": "Demander un devis",
+    "cta_2": "Découvrir nos services"
+  },
+  "urgence": {
+    "titre": "Dépannage urgent & Astreinte technique disponible",
+    "texte": "— Nous intervenons rapidement sur vos chantiers"
+  },
+  "confiance": {
+    "label_1": "ILS NOUS ONT FAIT",
+    "label_2": "CONFIANCE",
+    "stats": [
+      {
+        "nombre": "+30",
+        "label": "Chantiers réalisés"
+      },
+      {
+        "nombre": "7j/7",
+        "label": "Intervention rapide Île-de-France et nord de France"
+      },
+      {
+        "nombre": "100%",
+        "label": "Installations conformes NF C 15-100"
+      },
+      {
+        "nombre": "IDF",
+        "label": "Île-de-France et nord de France : PME BTP, promoteurs"
+      }
+    ]
+  },
+  "pour_qui": {
+    "label_1": "NOUS INTERVENONS",
+    "label_2": "POUR",
+    "items": [
+      "Entreprises du BTP",
+      "Génie civil",
+      "Promoteurs immobiliers",
+      "Collectivités",
+      "Particuliers"
+    ]
+  },
+  "services": {
+    "tag": "Ce que nous faisons",
+    "titre_1": "NOS",
+    "titre_2": "SERVICES",
+    "intro": "Des solutions complètes, fiables et sur mesure pour répondre à tous vos besoins en installations électriques, en bornes de recharge électrique ainsi qu'en plomberie provisoire."
+  },
+  "about": {
+    "tag": "À propos",
+    "titre": "L'ENGAGEMENT",
+    "intro": "Votre partenaire de confiance pour les installations électriques",
+    "titre_histoire": "HISTOIRE & MISSION",
+    "paragraphe_1": "IBIRAL ELEC est née de la volonté de proposer aux professionnels du BTP un service d'électricité spécialisé dans les installations provisoires de chantiers, l'IRVE, ainsi que les réseaux CFO et CFA.",
+    "paragraphe_2_debut": "Forts d'une expérience de plus de",
+    "paragraphe_2_surligne": "15 ans",
+    "paragraphe_2_fin": "dans le secteur, nous avons développé une expertise pointue dans la gestion des contraintes spécifiques aux chantiers : délais serrés, environnements complexes et normes de sécurité strictes.",
+    "paragraphe_3_titre": "Notre mission :",
+    "paragraphe_3_texte": "Fournir des solutions électriques fiables, sécurisées et conformes aux normes, adaptées aux besoins spécifiques de chaque projet. Nous accompagnons nos clients de A à Z en garantissant qualité et respect des délais.",
+    "bouton": "Nous contacter",
+    "titre_valeurs": "NOS VALEURS",
+    "valeurs": [
+      {
+        "titre": "Sécurité avant tout",
+        "texte": "Respect strict des normes NF C 15-100 et des réglementations en vigueur pour garantir la sécurité de vos installations."
+      },
+      {
+        "titre": "Équipe qualifiée",
+        "texte": "Des électriciens expérimentés et formés aux spécificités des chantiers BTP et des environnements complexes."
+      },
+      {
+        "titre": "Qualité garantie",
+        "texte": "Travail soigné, installations conformes et suivi rigoureux de chaque projet, du début à la fin."
+      },
+      {
+        "titre": "Réactivité",
+        "texte": "Intervention rapide et adaptation à vos contraintes de planning pour ne jamais retarder vos chantiers."
+      }
+    ]
+  },
+  "galerie": {
+    "tag": "Nos documents",
+    "titre_1": "GALERIE",
+    "titre_2": "DOCUMENTS"
+  },
+  "qualifications": {
+    "tag": "Certifications",
+    "titre_1": "NOS",
+    "titre_2": "QUALIFICATIONS",
+    "intro": "Des habilitations reconnues pour des installations conformes et sécurisées",
+    "cartes": [
+      {
+        "titre": "Qualification Électrique",
+        "sous_titre": "Logement · Tertiaire · Industrie",
+        "cert_label": "Qualifelec",
+        "specs": [
+          {
+            "label": "LCPT",
+            "texte": "Installations électriques en logement et petit tertiaire.",
+            "badges": [
+              {
+                "texte": "LCPT",
+                "couleur": ""
+              }
+            ]
+          },
+          {
+            "label": "Tertiaire / Industriel",
+            "texte": "Solutions adaptées aux environnements complexes.",
+            "badges": [
+              {
+                "texte": "Tertiaire",
+                "couleur": ""
+              },
+              {
+                "texte": "Industriel",
+                "couleur": ""
+              }
+            ]
+          },
+          {
+            "label": "Distribution HT/BT",
+            "texte": "Maîtrise de la haute et basse tension.",
+            "badges": [
+              {
+                "texte": "Haute tension",
+                "couleur": ""
+              },
+              {
+                "texte": "Basse tension",
+                "couleur": ""
+              }
+            ]
+          }
+        ],
+        "bloc_titre": "",
+        "bloc_badges": []
+      },
+      {
+        "titre": "IRVE",
+        "sous_titre": "Infrastructure de Recharge pour Véhicules Électriques",
+        "cert_label": "Qualifelec",
+        "specs": [
+          {
+            "label": "",
+            "texte": "Maisons individuelles et petites installations.",
+            "badges": [
+              {
+                "texte": "P1 – Résidentiel",
+                "couleur": "p1"
+              }
+            ]
+          },
+          {
+            "label": "",
+            "texte": "Copropriétés, entreprises et systèmes de supervision.",
+            "badges": [
+              {
+                "texte": "P2 – Copropriétés & Entreprises",
+                "couleur": "p2"
+              }
+            ]
+          },
+          {
+            "label": "",
+            "texte": "Recharge rapide (bornes DC) et stations publiques.",
+            "badges": [
+              {
+                "texte": "P3 – Charge rapide DC",
+                "couleur": "p3"
+              }
+            ]
+          }
+        ],
+        "bloc_titre": "Expertises associées",
+        "bloc_badges": [
+          {
+            "texte": "MA1",
+            "couleur": ""
+          },
+          {
+            "texte": "MA2",
+            "couleur": ""
+          },
+          {
+            "texte": "MA3",
+            "couleur": ""
+          },
+          {
+            "texte": "IRVET",
+            "couleur": ""
+          },
+          {
+            "texte": "PIL",
+            "couleur": ""
+          }
+        ]
+      },
+      {
+        "titre": "CFO / CFA",
+        "sous_titre": "Courants Forts & Courants Faibles",
+        "cert_label": "Qualifelec",
+        "specs": [
+          {
+            "label": "CFO — Courants Forts",
+            "texte": "Conception de TGBT, armoires de distribution et gestion de la puissance énergétique.",
+            "badges": [
+              {
+                "texte": "TGBT",
+                "couleur": ""
+              },
+              {
+                "texte": "Armoires distribution",
+                "couleur": ""
+              },
+              {
+                "texte": "Puissance énergétique",
+                "couleur": ""
+              }
+            ]
+          },
+          {
+            "label": "CFA — Courants Faibles",
+            "texte": "Réseaux VDI, contrôle d'accès, vidéosurveillance et détection incendie.",
+            "badges": [
+              {
+                "texte": "VDI",
+                "couleur": ""
+              },
+              {
+                "texte": "Fibre optique",
+                "couleur": ""
+              },
+              {
+                "texte": "Contrôle accès",
+                "couleur": ""
+              },
+              {
+                "texte": "Vidéosurveillance",
+                "couleur": ""
+              },
+              {
+                "texte": "Détection incendie",
+                "couleur": ""
+              }
+            ]
+          }
+        ],
+        "bloc_titre": "",
+        "bloc_badges": []
+      },
+      {
+        "titre": "RGE",
+        "sous_titre": "Reconnue Garant de l'Environnement",
+        "cert_label": "Certifié RGE",
+        "specs": [
+          {
+            "label": "Éco-conception",
+            "texte": "Installations électriques conformes aux exigences environnementales et aux normes de performance énergétique.",
+            "badges": [
+              {
+                "texte": "Performance énergétique",
+                "couleur": ""
+              },
+              {
+                "texte": "Normes RE2020",
+                "couleur": ""
+              }
+            ]
+          },
+          {
+            "label": "Éligibilité aides d'État",
+            "texte": "Travaux éligibles aux dispositifs MaPrimeRénov', CEE et TVA réduite pour vos clients.",
+            "badges": [
+              {
+                "texte": "MaPrimeRénov'",
+                "couleur": ""
+              },
+              {
+                "texte": "CEE",
+                "couleur": ""
+              },
+              {
+                "texte": "TVA 5,5 %",
+                "couleur": ""
+              }
+            ]
+          }
+        ],
+        "bloc_titre": "",
+        "bloc_badges": []
+      }
+    ]
+  },
+  "contact": {
+    "titre_1": "CONTACTEZ-",
+    "titre_2": "NOUS",
+    "label_telephone": "Téléphone",
+    "label_email": "E-mail",
+    "label_adresse": "Adresse",
+    "label_horaires": "Horaires",
+    "horaires_1": "Lundi – Vendredi : 07:00 – 20:00",
+    "horaires_2": "Samedi & Dimanche : Fermé",
+    "form": {
+      "label_nom": "Nom *",
+      "placeholder_nom": "Votre nom",
+      "label_societe": "Société",
+      "placeholder_societe": "Votre société",
+      "label_email": "E-mail *",
+      "placeholder_email": "votre@email.com",
+      "label_telephone": "Téléphone",
+      "placeholder_telephone": "06 00 00 00 00",
+      "label_prestation": "Type de prestation",
+      "options": [
+        "Sélectionnez une prestation",
+        "Installation électrique provisoire",
+        "Électricité générale",
+        "Borne de recharge électrique",
+        "Plomberie provisoire",
+        "Éclairage provisoire",
+        "Maintenance / Dépannage",
+        "Autre"
+      ],
+      "label_message": "Message *",
+      "placeholder_message": "Décrivez votre projet ou besoin…",
+      "bouton": "Envoyer ma demande"
+    }
+  },
+  "footer": {
+    "tagline": "Expert des installations provisoires de chantier · IRVE",
+    "zone": "Villers-Saint-Paul (60) – Île-de-France et nord de France",
+    "titre_services": "Nos services",
+    "liens": [
+      "Installation électrique provisoire",
+      "Plomberie provisoire",
+      "CFO / CFA / IRVE",
+      "Maintenance & Dépannage"
+    ],
+    "titre_contact": "Contact",
+    "copyright": "© 2025 IBIRAL ELEC – Tous droits réservés",
+    "zone_bottom": "Villers-Saint-Paul (60) – Île-de-France et nord de France",
+    "mentions_label": "Mentions légales",
+    "mentions_texte": "— SAS IBIRAL ELEC — SIRET 999 540 719 00013 — 6 Rue Jean Jaurès, 60870 Villers-Saint-Paul — Hébergement : Vercel Inc."
+  }
+}

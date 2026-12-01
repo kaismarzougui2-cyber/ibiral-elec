@@ -4,37 +4,105 @@
       "id": "1",
       "titre": "Installations Provisoires de Chantier",
       "accroche": "Électricité provisoire et réhabilitation lourde : notre cœur de métier.",
-      "image": "/assets/electricite-chantier.png"
+      "image": "/assets/electricite-chantier.png",
+      "sous_sections": [
+        {
+          "titre": "Électricité Provisoire de Chantier",
+          "points": [
+            "Étude, conception et conseil technique",
+            "Démarches Enedis et autorisations de voirie",
+            "Fourniture et pose d'armoires de comptage (Tarifs Bleu, Jaune, Vert)",
+            "Fourniture et pose de TGBT",
+            "Fourniture et pose d'armoires de grues",
+            "Fourniture et pose d'armoires de base vie et raccordement des modules",
+            "Fourniture et pose de coffrets de chantier 40A et 63A",
+            "Fourniture et pose de lignes aériennes sur massifs béton et poteaux bois",
+            "Dépannage des installations électriques et service d'astreinte"
+          ]
+        },
+        {
+          "titre": "Spécialité Réhabilitation Lourde",
+          "points": [
+            "Fourniture d'armoires de broc",
+            "Fourniture d'armoires de sciage",
+            "Fourniture et pose de coffrets de chantier adaptés",
+            "Fourniture de base vie complète : séparation habillage",
+            "Mise en place des prises de courant",
+            "Éclairage de circulation : ruban LED et réglette",
+            "Éclairage de sécurité : BAES",
+            "Éclairage extérieur : phare",
+            "Éclairage des grues"
+          ]
+        }
+      ],
+      "points": []
     },
     {
       "id": "2",
       "titre": "Éclairage de Chantier",
       "accroche": "Solutions d'éclairage performantes.",
-      "image": "/assets/eclairage-chantier.jpg"
+      "image": "/assets/eclairage-chantier.jpg",
+      "points": [
+        "Éclairage de circulation : ruban LED et réglette",
+        "Éclairage de sécurité : BAES",
+        "Éclairage extérieur : phare",
+        "Éclairage des grues"
+      ],
+      "sous_sections": []
     },
     {
       "id": "3",
       "titre": "Plomberie Provisoire de Chantier",
       "accroche": "Installation de plomberie provisoire de chantier.",
-      "image": "/assets/plomberie-chantier.png"
+      "image": "/assets/plomberie-chantier.png",
+      "points": [
+        "Raccordement de base vie en eau",
+        "Évacuation des eaux usées",
+        "Points d'eau sur chantier",
+        "Fourniture et pose de WC, douches, éviers, points d'eau et ballons d'eau chaude"
+      ],
+      "sous_sections": []
     },
     {
       "id": "4",
       "titre": "IRVE",
       "accroche": "Solutions de recharge pour voitures électriques.",
-      "image": "/assets/irve-chantier.webp"
+      "image": "/assets/irve-chantier.webp",
+      "points": [
+        "Étude et faisabilité",
+        "Dimensionnement de l'installation",
+        "Fourniture et pose de bornes de recharge : particuliers et professionnels",
+        "Installation de bornes IRVE"
+      ],
+      "sous_sections": []
     },
     {
       "id": "5",
       "titre": "Électricité Générale",
       "accroche": "Installation CFO et CFA.",
-      "image": "/assets/electricite-generale.png"
+      "image": "/assets/electricite-generale.png",
+      "points": [
+        "Étude et conception",
+        "Étude d'exécution",
+        "Fourniture et pose de chemins de câbles",
+        "Fourniture et tirage de câbles",
+        "Fourniture et pose d'équipements électriques",
+        "Essais et mise en service"
+      ],
+      "sous_sections": []
     },
     {
       "id": "6",
       "titre": "Bureau D'Étude",
       "accroche": "Étude des installations électriques.",
-      "image": "/assets/bureau-etude.jpg"
+      "image": "/assets/bureau-etude.jpg",
+      "points": [
+        "Étude de faisabilité",
+        "Conception des installations électriques",
+        "Étude d'exécution des installations électriques",
+        "Gestion de projet clés en main"
+      ],
+      "sous_sections": []
     }
   ]
 }

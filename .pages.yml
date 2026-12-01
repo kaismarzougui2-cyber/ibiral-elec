@@ -4,7 +4,7 @@ media:
 
 content:
   - name: settings
-    label: "Paramètres du site"
+    label: "1. Coordonnées"
     path: content/settings.json
     type: file
     fields:
@@ -21,65 +21,249 @@ content:
         label: Adresse – rue
         type: string
       - name: adresse_ligne2
-        label: Adresse – ville
+        label: Adresse – code postal et ville
         type: string
       - name: hero_sub
-        label: Texte hero (sous le titre)
+        label: Accroche sous le titre principal (une ligne par retour à la ligne)
         type: text
 
+  - name: textes
+    label: "2. Tous les textes du site"
+    path: content/textes.json
+    type: file
+    fields:
+      - name: header
+        label: Menu du haut
+        type: object
+        fields:
+          - { name: tagline, label: Slogan sous le logo, type: string }
+          - { name: nav_1, label: "Lien 1", type: string }
+          - { name: nav_2, label: "Lien 2", type: string }
+          - { name: nav_cta, label: "Bouton contact", type: string }
+
+      - name: hero
+        label: Bandeau principal
+        type: object
+        fields:
+          - { name: badge, label: Badge (ex. Spécialiste BTP), type: string }
+          - { name: titre_sub, label: Sous-titre du grand titre, type: string }
+          - { name: cta_1, label: "Bouton 1", type: string }
+          - { name: cta_2, label: "Bouton 2", type: string }
+
+      - name: urgence
+        label: Bandeau urgence
+        type: object
+        fields:
+          - { name: titre, label: Texte en gras, type: string }
+          - { name: texte, label: Texte à la suite, type: string }
+
+      - name: confiance
+        label: Chiffres clés & clients
+        type: object
+        fields:
+          - { name: label_1, label: "Titre clients – début", type: string }
+          - { name: label_2, label: "Titre clients – mot en jaune", type: string }
+          - name: stats
+            label: Chiffres clés
+            type: object
+            list: true
+            fields:
+              - { name: nombre, label: Chiffre, type: string }
+              - { name: label, label: Légende, type: string }
+
+      - name: pour_qui
+        label: Nous intervenons pour
+        type: object
+        fields:
+          - { name: label_1, label: "Titre – début", type: string }
+          - { name: label_2, label: "Titre – mot en jaune", type: string }
+          - name: items
+            label: Types de clients (5 maximum)
+            type: string
+            list: true
+
+      - name: services
+        label: "Section Services – en-tête"
+        type: object
+        fields:
+          - { name: tag, label: Petite étiquette, type: string }
+          - { name: titre_1, label: "Titre – partie bleue", type: string }
+          - { name: titre_2, label: "Titre – partie orange", type: string }
+          - { name: intro, label: Texte d'introduction, type: text }
+
+      - name: about
+        label: "Section À propos"
+        type: object
+        fields:
+          - { name: tag, label: Petite étiquette, type: string }
+          - { name: titre, label: Début du titre, type: string }
+          - { name: intro, label: Texte d'introduction, type: string }
+          - { name: titre_histoire, label: "Titre – Histoire & mission", type: string }
+          - { name: paragraphe_1, label: "Paragraphe 1", type: text }
+          - { name: paragraphe_2_debut, label: "Paragraphe 2 – début", type: string }
+          - { name: paragraphe_2_surligne, label: "Paragraphe 2 – mot en jaune", type: string }
+          - { name: paragraphe_2_fin, label: "Paragraphe 2 – suite", type: text }
+          - { name: paragraphe_3_titre, label: "Mission – titre en jaune", type: string }
+          - { name: paragraphe_3_texte, label: "Mission – texte", type: text }
+          - { name: bouton, label: Texte du bouton, type: string }
+          - { name: titre_valeurs, label: "Titre – Nos valeurs", type: string }
+          - name: valeurs
+            label: Les valeurs (4)
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: texte, label: Description, type: text }
+
+      - name: galerie
+        label: "Section Galerie – en-tête"
+        type: object
+        fields:
+          - { name: tag, label: Petite étiquette, type: string }
+          - { name: titre_1, label: "Titre – partie bleue", type: string }
+          - { name: titre_2, label: "Titre – partie orange", type: string }
+
+      - name: qualifications
+        label: Qualifications
+        type: object
+        fields:
+          - { name: tag, label: Petite étiquette, type: string }
+          - { name: titre_1, label: "Titre – partie bleue", type: string }
+          - { name: titre_2, label: "Titre – partie orange", type: string }
+          - { name: intro, label: Texte d'introduction, type: string }
+          - name: cartes
+            label: Les 4 cartes (ne pas en ajouter ni en retirer)
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre, type: string }
+              - { name: sous_titre, label: Sous-titre, type: string }
+              - { name: cert_label, label: Nom de la certification, type: string }
+              - name: specs
+                label: Blocs de détail (ne pas en ajouter ni en retirer)
+                type: object
+                list: true
+                fields:
+                  - { name: label, label: Intitulé (laisser vide si aucun), type: string }
+                  - { name: texte, label: Description, type: text }
+                  - name: badges
+                    label: Étiquettes
+                    type: object
+                    list: true
+                    fields:
+                      - { name: texte, label: Texte, type: string }
+                      - { name: couleur, label: "Couleur : vide, p1 (vert), p2 (orange) ou p3 (rouge)", type: string }
+              - { name: bloc_titre, label: "Titre du bloc supplémentaire (carte IRVE)", type: string }
+              - name: bloc_badges
+                label: Étiquettes du bloc supplémentaire
+                type: object
+                list: true
+                fields:
+                  - { name: texte, label: Texte, type: string }
+                  - { name: couleur, label: "Couleur : vide, p1, p2 ou p3", type: string }
+
+      - name: contact
+        label: Section Contact
+        type: object
+        fields:
+          - { name: titre_1, label: "Titre – partie bleue", type: string }
+          - { name: titre_2, label: "Titre – partie orange", type: string }
+          - { name: label_telephone, label: "Libellé Téléphone", type: string }
+          - { name: label_email, label: "Libellé E-mail", type: string }
+          - { name: label_adresse, label: "Libellé Adresse", type: string }
+          - { name: label_horaires, label: "Libellé Horaires", type: string }
+          - { name: horaires_1, label: "Horaires – ligne 1", type: string }
+          - { name: horaires_2, label: "Horaires – ligne 2", type: string }
+          - name: form
+            label: Formulaire
+            type: object
+            fields:
+              - { name: label_nom, label: "Libellé Nom", type: string }
+              - { name: placeholder_nom, label: "Exemple Nom", type: string }
+              - { name: label_societe, label: "Libellé Société", type: string }
+              - { name: placeholder_societe, label: "Exemple Société", type: string }
+              - { name: label_email, label: "Libellé E-mail", type: string }
+              - { name: placeholder_email, label: "Exemple E-mail", type: string }
+              - { name: label_telephone, label: "Libellé Téléphone", type: string }
+              - { name: placeholder_telephone, label: "Exemple Téléphone", type: string }
+              - { name: label_prestation, label: "Libellé Prestation", type: string }
+              - name: options
+                label: Choix de prestations (le 1er est le texte par défaut)
+                type: string
+                list: true
+              - { name: label_message, label: "Libellé Message", type: string }
+              - { name: placeholder_message, label: "Exemple Message", type: string }
+              - { name: bouton, label: Texte du bouton d'envoi, type: string }
+
+      - name: footer
+        label: Pied de page
+        type: object
+        fields:
+          - { name: tagline, label: Slogan, type: string }
+          - { name: zone, label: Zone d'intervention, type: string }
+          - { name: titre_services, label: "Titre colonne Services", type: string }
+          - name: liens
+            label: Liens services
+            type: string
+            list: true
+          - { name: titre_contact, label: "Titre colonne Contact", type: string }
+          - { name: copyright, label: Copyright, type: string }
+          - { name: zone_bottom, label: Zone (bas de page), type: string }
+          - { name: mentions_label, label: "Mentions légales – titre", type: string }
+          - { name: mentions_texte, label: "Mentions légales – texte", type: text }
+
   - name: clients
-    label: "Clients – Ils nous ont fait confiance"
+    label: "3. Clients – Ils nous ont fait confiance"
     path: content/clients.json
     type: file
     fields:
       - name: clients
-        label: Liste des clients
+        label: Liste des clients (ajouter / supprimer / réorganiser)
+        type: object
         list: true
         fields:
-          - name: nom
-            label: Nom du client
-            type: string
-          - name: logo
-            label: Logo
-            type: image
+          - { name: nom, label: Nom du client, type: string }
+          - { name: logo, label: Logo, type: image }
 
   - name: services
-    label: "Nos services (cartes)"
+    label: "4. Cartes de services"
     path: content/services.json
     type: file
     fields:
       - name: services
-        label: Cartes de services
+        label: Les 6 cartes (ne pas en ajouter ni en retirer)
+        type: object
         list: true
         fields:
-          - name: id
-            label: ID (ne pas modifier)
+          - { name: id, label: "ID – ne pas modifier", type: string }
+          - { name: titre, label: Titre de la carte, type: string }
+          - { name: accroche, label: Sous-titre, type: string }
+          - { name: image, label: Photo, type: image }
+          - name: points
+            label: Liste à puces
             type: string
-          - name: titre
-            label: Titre de la carte
-            type: string
-          - name: accroche
-            label: Sous-titre / Accroche
-            type: string
-          - name: image
-            label: Photo
-            type: image
+            list: true
+          - name: sous_sections
+            label: "Sous-blocs (uniquement la 1re carte)"
+            type: object
+            list: true
+            fields:
+              - { name: titre, label: Titre du sous-bloc, type: string }
+              - name: points
+                label: Liste à puces
+                type: string
+                list: true
 
   - name: galerie
-    label: "Galerie – Photos & documents"
+    label: "5. Galerie – Photos & documents"
     path: content/galerie.json
     type: file
     fields:
       - name: photos
         label: Photos (ajouter / supprimer / réorganiser)
+        type: object
         list: true
         fields:
-          - name: image
-            label: Image
-            type: image
-          - name: titre
-            label: Titre
-            type: string
-          - name: description
-            label: Description
-            type: text
+          - { name: image, label: Image, type: image }
+          - { name: titre, label: Titre, type: string }
+          - { name: description, label: Description, type: text }
