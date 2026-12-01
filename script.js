@@ -36,6 +36,42 @@
         }).join('');
       }
     }
+
+    const [svcRes, galRes] = await Promise.all([
+      fetch('/content/services.json'),
+      fetch('/content/galerie.json')
+    ]);
+
+    if (svcRes.ok) {
+      const data = await svcRes.json();
+      (data.services || []).forEach(s => {
+        const card = document.querySelector('[data-service-id="' + s.id + '"]');
+        if (!card) return;
+        const h3 = card.querySelector('h3');
+        const accroche = card.querySelector('.card-accroche');
+        const img = card.querySelector('.card-img-wrap img, .card-h-image img');
+        if (h3) h3.textContent = s.titre;
+        if (accroche) accroche.textContent = s.accroche;
+        if (img) { img.src = s.image; img.alt = s.titre; }
+      });
+    }
+
+    if (galRes.ok) {
+      const data = await galRes.json();
+      const grid = document.querySelector('.gallery-grid');
+      if (grid && Array.isArray(data.photos) && data.photos.length) {
+        const zoomIcon = '<span class="gallery-zoom-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M11 8v6M8 11h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg> Agrandir</span>';
+        grid.innerHTML = data.photos.map(p =>
+          '<div class="gallery-card">' +
+            '<div class="gallery-img-wrap" data-src="' + p.image + '" data-caption="' + p.titre + '">' +
+              '<img src="' + p.image + '" alt="' + p.titre + '" class="gallery-img" loading="lazy" />' +
+              zoomIcon +
+            '</div>' +
+            '<div class="gallery-body"><h3>' + p.titre + '</h3><p>' + p.description + '</p></div>' +
+          '</div>'
+        ).join('');
+      }
+    }
   } catch (_) { /* fallback to static HTML */ }
 })();
 
@@ -186,7 +222,7 @@ document.addEventListener('DOMContentLoaded', () => {
   `;
   document.head.appendChild(style);
 
-  // ── Lightbox ──
+  // ── Lightbox (event delegation – works after CMS gallery rebuild) ──
   const lightbox     = document.getElementById('lightbox');
   const lightboxImg  = document.getElementById('lightboxImg');
   const lightboxCap  = document.getElementById('lightboxCaption');
@@ -194,12 +230,14 @@ document.addEventListener('DOMContentLoaded', () => {
   const lightboxPrev = document.getElementById('lightboxPrev');
   const lightboxNext = document.getElementById('lightboxNext');
 
-  const items = Array.from(document.querySelectorAll('.gallery-img-wrap[data-src]'));
   let current = 0;
+  const getItems = () => Array.from(document.querySelectorAll('.gallery-img-wrap[data-src]'));
 
   function openLightbox(index) {
+    const items = getItems();
     current = index;
     const item = items[index];
+    if (!item) return;
     lightboxImg.src = item.dataset.src;
     lightboxImg.alt = item.dataset.caption || '';
     lightboxCap.textContent = item.dataset.caption || '';
@@ -214,14 +252,19 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function navigate(dir) {
+    const items = getItems();
     current = (current + dir + items.length) % items.length;
     const item = items[current];
+    if (!item) return;
     lightboxImg.src = item.dataset.src;
     lightboxImg.alt = item.dataset.caption || '';
     lightboxCap.textContent = item.dataset.caption || '';
   }
 
-  items.forEach((wrap, i) => wrap.addEventListener('click', () => openLightbox(i)));
+  document.addEventListener('click', e => {
+    const wrap = e.target.closest('.gallery-img-wrap[data-src]');
+    if (wrap) { openLightbox(getItems().indexOf(wrap)); return; }
+  });
   lightboxClose.addEventListener('click', closeLightbox);
   lightboxPrev.addEventListener('click', () => navigate(-1));
   lightboxNext.addEventListener('click', () => navigate(1));

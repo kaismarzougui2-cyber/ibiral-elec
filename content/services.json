@@ -1,0 +1,40 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "titre": "Installations Provisoires de Chantier",
+      "accroche": "Électricité provisoire et réhabilitation lourde : notre cœur de métier.",
+      "image": "/assets/electricite-chantier.png"
+    },
+    {
+      "id": "2",
+      "titre": "Éclairage de Chantier",
+      "accroche": "Solutions d'éclairage performantes.",
+      "image": "/assets/eclairage-chantier.jpg"
+    },
+    {
+      "id": "3",
+      "titre": "Plomberie Provisoire de Chantier",
+      "accroche": "Installation de plomberie provisoire de chantier.",
+      "image": "/assets/plomberie-chantier.png"
+    },
+    {
+      "id": "4",
+      "titre": "IRVE",
+      "accroche": "Solutions de recharge pour voitures électriques.",
+      "image": "/assets/irve-chantier.webp"
+    },
+    {
+      "id": "5",
+      "titre": "Électricité Générale",
+      "accroche": "Installation CFO et CFA.",
+      "image": "/assets/electricite-generale.png"
+    },
+    {
+      "id": "6",
+      "titre": "Bureau D'Étude",
+      "accroche": "Étude des installations électriques.",
+      "image": "/assets/bureau-etude.jpg"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "photos": [
+    {
+      "image": "/assets/installation-bornes-irve.webp",
+      "titre": "Installation de bornes IRVE",
+      "description": "Flyer présentant nos services d'installation de bornes de recharge pour véhicules électriques avec étude de puissance et mise en service complète."
+    },
+    {
+      "image": "/assets/presentation-ibiral-elec.webp",
+      "titre": "Présentation IBIRAL ELEC",
+      "description": "Flyer de présentation de l'entreprise détaillant nos services et notre expertise en installations électriques de chantier."
+    },
+    {
+      "image": "/assets/engagement-qualite.webp",
+      "titre": "Engagement qualité",
+      "description": "Notre engagement pour des installations conformes, sécurisées et réalisées dans le respect des normes en vigueur."
+    }
+  ]
+}

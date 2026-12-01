@@ -42,3 +42,44 @@ content:
           - name: logo
             label: Logo
             type: image
+
+  - name: services
+    label: "Nos services (cartes)"
+    path: content/services.json
+    type: file
+    fields:
+      - name: services
+        label: Cartes de services
+        list: true
+        fields:
+          - name: id
+            label: ID (ne pas modifier)
+            type: string
+          - name: titre
+            label: Titre de la carte
+            type: string
+          - name: accroche
+            label: Sous-titre / Accroche
+            type: string
+          - name: image
+            label: Photo
+            type: image
+
+  - name: galerie
+    label: "Galerie – Photos & documents"
+    path: content/galerie.json
+    type: file
+    fields:
+      - name: photos
+        label: Photos (ajouter / supprimer / réorganiser)
+        list: true
+        fields:
+          - name: image
+            label: Image
+            type: image
+          - name: titre
+            label: Titre
+            type: string
+          - name: description
+            label: Description
+            type: text
