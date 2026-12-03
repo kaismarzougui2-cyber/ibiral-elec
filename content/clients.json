@@ -27,6 +27,50 @@
     {
       "nom": "COLAS GENIE CIVIL ",
       "logo": "/assets/colas_gnie_civil_logo.jpg"
+    },
+    {
+      "nom": "GROUPE LOUANGE",
+      "logo": "/assets/groupelouange.jpg"
+    },
+    {
+      "nom": "GROUPE BALAS ",
+      "logo": "/assets/groupe_balas_logo.jpg"
+    },
+    {
+      "nom": "CCR",
+      "logo": "/assets/71-272_logo-ccr-pour-site.avif"
+    },
+    {
+      "nom": "ICOP",
+      "logo": "/assets/ICOPColor_def.png"
+    },
+    {
+      "nom": "GROUPE FAUCHE ",
+      "logo": "/assets/d2e3f60d0072e830c9e6634f06be4d79.jpg"
+    },
+    {
+      "nom": "ETT",
+      "logo": "/assets/logo-1.png"
+    },
+    {
+      "nom": "LEM'BAT ",
+      "logo": "/assets/lembat-blanc-jaune-v2.png"
+    },
+    {
+      "nom": "LOGISUR",
+      "logo": "/assets/logisurPageEntreprise.png"
+    },
+    {
+      "nom": "MK CONSTRUCTION ",
+      "logo": "/assets/Logo_MK_Constructions-1.png"
+    },
+    {
+      "nom": "RMB CONSTRUCTION ",
+      "logo": "/assets/Logo_RMB_Construction.png"
+    },
+    {
+      "nom": "CEGELEC DATE CENTER ",
+      "logo": "/assets/Logo-Cegelec-Tertiaire-IDF-OK.webp"
     }
   ]
 }
